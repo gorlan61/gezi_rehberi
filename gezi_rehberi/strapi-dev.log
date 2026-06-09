@@ -1,0 +1,618 @@
+
+> gezi-rehberi-backend@0.1.0 develop
+> strapi develop
+
+[2026-06-09 03:26:41.438] [33mwarn[39m: [email]: The "sendmail" email provider is still supported, but for most production setups that use a dedicated SMTP relay, consider switching to @strapi/provider-email-nodemailer (set `provider` to `"nodemailer"` in your email plugin config). This message is only shown in non-production environments.
+[INFO] Including the following ENV variables as part of the JS bundle:
+    - ADMIN_PATH
+    - STRAPI_ADMIN_BACKEND_URL
+    - STRAPI_TELEMETRY_DISABLED
+    - STRAPI_AI_URL
+    - STRAPI_ANALYTICS_URL
+
+ Project information
+
+[90m┌────────────────────[39m[90m┬──────────────────────────────────────────────────┐[39m
+[90m│[39m Time               [90m│[39m Tue Jun 09 2026 03:26:47 GMT+0300 (Türkiye Stan… [90m│[39m
+[90m│[39m Launched in        [90m│[39m 8437 ms                                          [90m│[39m
+[90m│[39m Environment        [90m│[39m development                                      [90m│[39m
+[90m│[39m Process PID        [90m│[39m 19204                                            [90m│[39m
+[90m│[39m Version            [90m│[39m 5.47.0 (node v24.16.0)                           [90m│[39m
+[90m│[39m Edition            [90m│[39m Community                                        [90m│[39m
+[90m│[39m Database           [90m│[39m sqlite                                           [90m│[39m
+[90m│[39m Database name      [90m│[39m .tmp\data.db                                     [90m│[39m
+[90m└────────────────────[39m[90m┴──────────────────────────────────────────────────┘[39m
+
+ Actions available
+
+Welcome back!
+To access the server ⚡️, go to:
+http://localhost:1337
+
+[2026-06-09 03:26:47.060] [32minfo[39m: Strapi started successfully
+[2026-06-09 03:27:26.710] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200 (47 ms) 200
+[2026-06-09 03:27:26.747] [32mhttp[39m: DELETE /api/places/a6a6cz324upyixo7q3b4m57n (28 ms) 204
+[2026-06-09 03:27:26.765] [32mhttp[39m: DELETE /api/places/ad6jgrqqzhfarejqpv9s4zjg (14 ms) 204
+[2026-06-09 03:27:26.787] [32mhttp[39m: DELETE /api/places/hnszjei3gu9wprw0wdoo65vn (18 ms) 204
+[2026-06-09 03:27:26.807] [32mhttp[39m: DELETE /api/places/i4pwjn4rcfxkeyrtay8ych2e (17 ms) 204
+[2026-06-09 03:27:26.824] [32mhttp[39m: DELETE /api/places/i4zqlvdn4lhlb95lp9zyvshj (14 ms) 204
+[2026-06-09 03:27:26.843] [32mhttp[39m: DELETE /api/places/i5rwnow43kzdcb53f44p9j5n (16 ms) 204
+[2026-06-09 03:27:26.860] [32mhttp[39m: DELETE /api/places/i7ewl93vi9jjwd566c7ssfee (14 ms) 204
+[2026-06-09 03:27:26.877] [32mhttp[39m: DELETE /api/places/kyi9pj270m2qm40x6odhnfq2 (14 ms) 204
+[2026-06-09 03:27:26.898] [32mhttp[39m: DELETE /api/places/li87vce55axz2l33vy7fz4n6 (14 ms) 204
+[2026-06-09 03:27:26.915] [32mhttp[39m: DELETE /api/places/m05cnavdwfek764nfbtwie4q (14 ms) 204
+[2026-06-09 03:27:26.934] [32mhttp[39m: DELETE /api/places/o6hxs10hs4v37x3uxstk82me (16 ms) 204
+[2026-06-09 03:27:26.949] [32mhttp[39m: DELETE /api/places/o9p1yspd93cb6l4h6wfja88z (13 ms) 204
+[2026-06-09 03:27:26.985] [32mhttp[39m: DELETE /api/places/ounys1ocbp8xrui74admf1xd (14 ms) 204
+[2026-06-09 03:27:27.002] [32mhttp[39m: DELETE /api/places/pzhy9fif0ufaovy3snohmj7f (15 ms) 204
+[2026-06-09 03:27:27.018] [32mhttp[39m: DELETE /api/places/q1c990tedzsi8tm7d32yi45a (13 ms) 204
+[2026-06-09 03:27:27.035] [32mhttp[39m: DELETE /api/places/q6jwje47japyzl95hvz97fk5 (15 ms) 204
+[2026-06-09 03:27:27.050] [32mhttp[39m: DELETE /api/places/q9lkpyxbck4ofqhpb470lbi8 (13 ms) 204
+[2026-06-09 03:27:27.066] [32mhttp[39m: DELETE /api/places/qa5h41cv6sswkh9dnqnpla55 (14 ms) 204
+[2026-06-09 03:27:27.081] [32mhttp[39m: DELETE /api/places/sczi1koz8h8h1hqcm8hvzqvj (13 ms) 204
+[2026-06-09 03:27:27.098] [32mhttp[39m: DELETE /api/places/u02ytbb9ccthpy8ooxrlwgfi (15 ms) 204
+[2026-06-09 03:27:27.114] [32mhttp[39m: DELETE /api/places/uh0d5kr4dqxewel3ogv5djuz (13 ms) 204
+[2026-06-09 03:27:27.129] [32mhttp[39m: DELETE /api/places/x7cdkiznvmtcxq611ikxp4p4 (13 ms) 204
+[2026-06-09 03:27:27.164] [32mhttp[39m: DELETE /api/places/xd6pk2dpxbinxuxcklcq6fxb (13 ms) 204
+[2026-06-09 03:27:27.190] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=200 (8 ms) 200
+[2026-06-09 03:27:27.215] [32mhttp[39m: DELETE /api/cities/jzvcuz7cmn6i8t09s6cgz9dj (15 ms) 204
+[2026-06-09 03:27:27.234] [32mhttp[39m: DELETE /api/cities/ra444anqua4abzysgqrfsfu0 (13 ms) 204
+[2026-06-09 03:27:27.253] [32mhttp[39m: DELETE /api/cities/tuog7alru3687k8f0bxtb1rd (12 ms) 204
+[2026-06-09 03:27:27.271] [32mhttp[39m: DELETE /api/cities/xic9oxflm1nzoy6munk678f5 (12 ms) 204
+[2026-06-09 03:27:27.283] [32mhttp[39m: GET /api/upload/files (10 ms) 200
+[2026-06-09 03:27:27.349] [32mhttp[39m: DELETE /api/upload/files/59 (46 ms) 200
+[2026-06-09 03:27:27.403] [32mhttp[39m: DELETE /api/upload/files/60 (26 ms) 200
+[2026-06-09 03:27:27.480] [32mhttp[39m: DELETE /api/upload/files/61 (62 ms) 200
+[2026-06-09 03:27:27.534] [32mhttp[39m: DELETE /api/upload/files/62 (30 ms) 200
+[2026-06-09 03:27:27.573] [32mhttp[39m: DELETE /api/upload/files/63 (30 ms) 200
+[2026-06-09 03:27:27.611] [32mhttp[39m: DELETE /api/upload/files/64 (24 ms) 200
+[2026-06-09 03:27:27.642] [32mhttp[39m: DELETE /api/upload/files/65 (22 ms) 200
+[2026-06-09 03:27:27.687] [32mhttp[39m: DELETE /api/upload/files/66 (30 ms) 200
+[2026-06-09 03:27:27.723] [32mhttp[39m: DELETE /api/upload/files/67 (26 ms) 200
+[2026-06-09 03:27:27.755] [32mhttp[39m: DELETE /api/upload/files/68 (24 ms) 200
+[2026-06-09 03:27:27.784] [32mhttp[39m: DELETE /api/upload/files/69 (20 ms) 200
+[2026-06-09 03:27:27.812] [32mhttp[39m: DELETE /api/upload/files/70 (21 ms) 200
+[2026-06-09 03:27:27.840] [32mhttp[39m: DELETE /api/upload/files/71 (20 ms) 200
+[2026-06-09 03:27:27.868] [32mhttp[39m: DELETE /api/upload/files/72 (20 ms) 200
+[2026-06-09 03:27:27.897] [32mhttp[39m: DELETE /api/upload/files/73 (21 ms) 200
+[2026-06-09 03:27:28.666] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (9 ms) 200
+[2026-06-09 03:27:28.728] [32mhttp[39m: POST /api/cities?locale=tr&status=published (58 ms) 201
+[2026-06-09 03:27:28.744] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (10 ms) 200
+[2026-06-09 03:27:28.773] [32mhttp[39m: PUT /api/cities/xic9oxflm1nzoy6munk678f5?locale=en&status=published (24 ms) 200
+[2026-06-09 03:27:29.512] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (8 ms) 200
+[2026-06-09 03:27:29.540] [32mhttp[39m: POST /api/cities?locale=tr&status=published (25 ms) 201
+[2026-06-09 03:27:29.557] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (9 ms) 200
+[2026-06-09 03:27:29.595] [32mhttp[39m: PUT /api/cities/tuog7alru3687k8f0bxtb1rd?locale=en&status=published (33 ms) 200
+[2026-06-09 03:27:30.406] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (8 ms) 200
+[2026-06-09 03:27:30.427] [32mhttp[39m: POST /api/cities?locale=tr&status=published (19 ms) 201
+[2026-06-09 03:27:30.441] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (8 ms) 200
+[2026-06-09 03:27:30.471] [32mhttp[39m: PUT /api/cities/jzvcuz7cmn6i8t09s6cgz9dj?locale=en&status=published (25 ms) 200
+[2026-06-09 03:27:31.178] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (9 ms) 200
+[2026-06-09 03:27:31.202] [32mhttp[39m: POST /api/cities?locale=tr&status=published (20 ms) 201
+[2026-06-09 03:27:31.217] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (8 ms) 200
+[2026-06-09 03:27:31.249] [32mhttp[39m: PUT /api/cities/ra444anqua4abzysgqrfsfu0?locale=en&status=published (27 ms) 200
+[2026-06-09 03:27:34.810] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (16 ms) 200
+[2026-06-09 03:27:36.853] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:27:37.090] [32mhttp[39m: POST /api/upload (250 ms) 201
+[2026-06-09 03:27:37.105] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (12 ms) 200
+[2026-06-09 03:27:37.143] [32mhttp[39m: POST /api/places?locale=tr&status=published (35 ms) 201
+[2026-06-09 03:27:37.159] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (9 ms) 200
+[2026-06-09 03:27:37.198] [32mhttp[39m: PUT /api/places/nmf959lr5gobre5qwcif9o8c?locale=en&status=published (32 ms) 200
+[2026-06-09 03:27:41.567] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (14 ms) 200
+[2026-06-09 03:27:43.596] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:27:43.768] [32mhttp[39m: POST /api/upload (179 ms) 201
+[2026-06-09 03:27:43.785] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (13 ms) 200
+[2026-06-09 03:27:43.818] [32mhttp[39m: POST /api/places?locale=tr&status=published (30 ms) 201
+[2026-06-09 03:27:43.836] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (10 ms) 200
+[2026-06-09 03:27:43.872] [32mhttp[39m: PUT /api/places/e7k0hre1k37m3mt39u0h3q11?locale=en&status=published (31 ms) 200
+[2026-06-09 03:27:47.406] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (14 ms) 200
+[2026-06-09 03:27:49.447] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:27:49.602] [32mhttp[39m: POST /api/upload (160 ms) 201
+[2026-06-09 03:27:49.618] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (12 ms) 200
+[2026-06-09 03:27:49.657] [32mhttp[39m: POST /api/places?locale=tr&status=published (36 ms) 201
+[2026-06-09 03:27:49.673] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (13 ms) 200
+[2026-06-09 03:27:49.708] [32mhttp[39m: PUT /api/places/rwynftryfqgx8ui52mgf8l1i?locale=en&status=published (30 ms) 200
+[2026-06-09 03:27:52.892] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (9 ms) 200
+[2026-06-09 03:27:54.914] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:27:55.075] [32mhttp[39m: POST /api/upload (167 ms) 201
+[2026-06-09 03:27:55.090] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (12 ms) 200
+[2026-06-09 03:27:55.120] [32mhttp[39m: POST /api/places?locale=tr&status=published (27 ms) 201
+[2026-06-09 03:27:55.140] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (14 ms) 200
+[2026-06-09 03:27:55.174] [32mhttp[39m: PUT /api/places/d9oyjyafihd2d0os7jo9314p?locale=en&status=published (28 ms) 200
+[2026-06-09 03:27:57.542] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (9 ms) 200
+[2026-06-09 03:27:59.586] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:27:59.756] [32mhttp[39m: POST /api/upload (175 ms) 201
+[2026-06-09 03:27:59.771] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (11 ms) 200
+[2026-06-09 03:27:59.803] [32mhttp[39m: POST /api/places?locale=tr&status=published (29 ms) 201
+[2026-06-09 03:27:59.823] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (14 ms) 200
+[2026-06-09 03:27:59.861] [32mhttp[39m: PUT /api/places/zixuu13yllg3i5k87099hsf9?locale=en&status=published (32 ms) 200
+[2026-06-09 03:28:03.045] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 03:28:05.085] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:05.256] [32mhttp[39m: POST /api/upload (177 ms) 201
+[2026-06-09 03:28:05.268] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (9 ms) 200
+[2026-06-09 03:28:05.305] [32mhttp[39m: POST /api/places?locale=tr&status=published (31 ms) 201
+[2026-06-09 03:28:05.318] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (10 ms) 200
+[2026-06-09 03:28:05.354] [32mhttp[39m: PUT /api/places/qoxcl0e79z80e29ea1ten2o6?locale=en&status=published (30 ms) 200
+[2026-06-09 03:28:08.621] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (11 ms) 200
+[2026-06-09 03:28:10.654] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:10.817] [32mhttp[39m: POST /api/upload (168 ms) 201
+[2026-06-09 03:28:10.835] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (15 ms) 200
+[2026-06-09 03:28:10.872] [32mhttp[39m: POST /api/places?locale=tr&status=published (33 ms) 201
+[2026-06-09 03:28:10.894] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (18 ms) 200
+[2026-06-09 03:28:10.953] [32mhttp[39m: PUT /api/places/gea5ymst5nc1usz1wolq42s5?locale=en&status=published (55 ms) 200
+[2026-06-09 03:28:14.529] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (11 ms) 200
+[2026-06-09 03:28:16.579] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:16.758] [32mhttp[39m: POST /api/upload (183 ms) 201
+[2026-06-09 03:28:16.773] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (12 ms) 200
+[2026-06-09 03:28:16.807] [32mhttp[39m: POST /api/places?locale=tr&status=published (31 ms) 201
+[2026-06-09 03:28:16.824] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (10 ms) 200
+[2026-06-09 03:28:16.862] [32mhttp[39m: PUT /api/places/qkpv2xrpqz5c8jtlx4kl8chy?locale=en&status=published (34 ms) 200
+[2026-06-09 03:28:20.633] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (10 ms) 200
+[2026-06-09 03:28:22.667] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:22.881] [32mhttp[39m: POST /api/upload (219 ms) 201
+[2026-06-09 03:28:22.897] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (13 ms) 200
+[2026-06-09 03:28:22.929] [32mhttp[39m: POST /api/places?locale=tr&status=published (29 ms) 201
+[2026-06-09 03:28:22.946] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (11 ms) 200
+[2026-06-09 03:28:22.980] [32mhttp[39m: PUT /api/places/ak9f6rpantsbdnsraz25frb3?locale=en&status=published (27 ms) 200
+[2026-06-09 03:28:27.395] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (11 ms) 200
+[2026-06-09 03:28:29.441] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:29.644] [32mhttp[39m: POST /api/upload (209 ms) 201
+[2026-06-09 03:28:29.658] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (11 ms) 200
+[2026-06-09 03:28:29.689] [32mhttp[39m: POST /api/places?locale=tr&status=published (27 ms) 201
+[2026-06-09 03:28:29.705] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (13 ms) 200
+[2026-06-09 03:28:29.735] [32mhttp[39m: PUT /api/places/qpmtve40d7fvw58yky4a997g?locale=en&status=published (26 ms) 200
+[2026-06-09 03:28:34.001] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 03:28:36.068] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:36.264] [32mhttp[39m: POST /api/upload (201 ms) 201
+[2026-06-09 03:28:36.281] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (13 ms) 200
+[2026-06-09 03:28:36.311] [32mhttp[39m: POST /api/places?locale=tr&status=published (27 ms) 201
+[2026-06-09 03:28:36.327] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (13 ms) 200
+[2026-06-09 03:28:36.363] [32mhttp[39m: PUT /api/places/wenwkhbwxgcnnjvyiylufz9e?locale=en&status=published (33 ms) 200
+[2026-06-09 03:28:40.910] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (10 ms) 200
+[2026-06-09 03:28:42.971] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:43.143] [32mhttp[39m: POST /api/upload (191 ms) 201
+[2026-06-09 03:28:43.157] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (10 ms) 200
+[2026-06-09 03:28:43.190] [32mhttp[39m: POST /api/places?locale=tr&status=published (29 ms) 201
+[2026-06-09 03:28:43.206] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (10 ms) 200
+[2026-06-09 03:28:43.241] [32mhttp[39m: PUT /api/places/u7w4bg9xabs7z2nxpx7jfzw7?locale=en&status=published (28 ms) 200
+[2026-06-09 03:28:47.132] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (14 ms) 200
+[2026-06-09 03:28:49.176] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:49.354] [32mhttp[39m: POST /api/upload (183 ms) 201
+[2026-06-09 03:28:49.367] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (10 ms) 200
+[2026-06-09 03:28:49.399] [32mhttp[39m: POST /api/places?locale=tr&status=published (27 ms) 201
+[2026-06-09 03:28:49.415] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (9 ms) 200
+[2026-06-09 03:28:49.448] [32mhttp[39m: PUT /api/places/ngonq6m5h6uzw26zb2eh087c?locale=en&status=published (27 ms) 200
+[2026-06-09 03:28:53.015] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (8 ms) 200
+[2026-06-09 03:28:55.048] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:28:55.225] [32mhttp[39m: POST /api/upload (183 ms) 201
+[2026-06-09 03:28:55.239] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (11 ms) 200
+[2026-06-09 03:28:55.267] [32mhttp[39m: POST /api/places?locale=tr&status=published (25 ms) 201
+[2026-06-09 03:28:55.279] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (8 ms) 200
+[2026-06-09 03:28:55.317] [32mhttp[39m: PUT /api/places/cugshirbixt0zrpspwr2d6t2?locale=en&status=published (28 ms) 200
+[2026-06-09 03:28:59.335] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (9 ms) 200
+[2026-06-09 03:29:01.366] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:29:01.554] [32mhttp[39m: POST /api/upload (193 ms) 201
+[2026-06-09 03:29:01.566] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (9 ms) 200
+[2026-06-09 03:29:01.594] [32mhttp[39m: POST /api/places?locale=tr&status=published (25 ms) 201
+[2026-06-09 03:29:01.607] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (9 ms) 200
+[2026-06-09 03:29:01.642] [32mhttp[39m: PUT /api/places/haamfow2454rezn92ahl0hk9?locale=en&status=published (28 ms) 200
+[2026-06-09 03:29:37.376] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=100 (10 ms) 200
+[2026-06-09 03:29:39.422] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200 (7 ms) 200
+[2026-06-09 03:29:56.843] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=100&sort=ad%3Aasc (10 ms) 200
+[2026-06-09 03:29:58.888] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200&fields%5B0%5D=documentId (8 ms) 200
+[2026-06-09 03:30:00.948] [32mhttp[39m: GET /api/places?filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd&locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&sort=puan%3Adesc (18 ms) 200
+[2026-06-09 03:30:03.006] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_178b29c30a.jpg (4 ms) 200
+[2026-06-09 03:30:03.331] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_178b29c30a.jpg (2 ms) 200
+[2026-06-09 03:30:05.028] [32mhttp[39m: GET /uploads/ankara_anadolu_medeniyetleri_muzesi_8c7848882e.jpg (2 ms) 200
+[2026-06-09 03:30:05.045] [32mhttp[39m: GET /uploads/ankara_anadolu_medeniyetleri_muzesi_8c7848882e.jpg (2 ms) 200
+[2026-06-09 03:30:07.078] [32mhttp[39m: GET /uploads/ankara_gordion_antik_kenti_dae3754334.jpg (2 ms) 200
+[2026-06-09 03:30:07.092] [32mhttp[39m: GET /uploads/ankara_gordion_antik_kenti_dae3754334.jpg (1 ms) 200
+[2026-06-09 03:30:09.111] [32mhttp[39m: GET /uploads/ankara_ankara_kalesi_e20a057da5.jpg (2 ms) 200
+[2026-06-09 03:30:09.872] [32mhttp[39m: GET /uploads/ankara_ankara_kalesi_e20a057da5.jpg (2 ms) 200
+[2026-06-09 03:58:17.045] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (39 ms) 200
+[2026-06-09 03:58:17.099] [32mhttp[39m: PUT /api/cities/l6hbev586rkrpbtbeoswc3f4?locale=tr&status=published (43 ms) 200
+[2026-06-09 03:58:17.114] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (11 ms) 200
+[2026-06-09 03:58:17.144] [32mhttp[39m: PUT /api/cities/xic9oxflm1nzoy6munk678f5?locale=en&status=published (28 ms) 200
+[2026-06-09 03:58:17.925] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (8 ms) 200
+[2026-06-09 03:58:17.951] [32mhttp[39m: PUT /api/cities/sfuvo24o4od7yn38q23ya9b9?locale=tr&status=published (23 ms) 200
+[2026-06-09 03:58:17.965] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (8 ms) 200
+[2026-06-09 03:58:17.992] [32mhttp[39m: PUT /api/cities/tuog7alru3687k8f0bxtb1rd?locale=en&status=published (22 ms) 200
+[2026-06-09 03:58:18.780] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (8 ms) 200
+[2026-06-09 03:58:18.808] [32mhttp[39m: PUT /api/cities/bukf6o29vskabhkbi2kiqcrd?locale=tr&status=published (25 ms) 200
+[2026-06-09 03:58:18.822] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (8 ms) 200
+[2026-06-09 03:58:18.854] [32mhttp[39m: PUT /api/cities/jzvcuz7cmn6i8t09s6cgz9dj?locale=en&status=published (27 ms) 200
+[2026-06-09 03:58:19.555] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (10 ms) 200
+[2026-06-09 03:58:19.578] [32mhttp[39m: PUT /api/cities/wgw5zu0rt6ebusmm5yveoy55?locale=tr&status=published (19 ms) 200
+[2026-06-09 03:58:19.593] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (7 ms) 200
+[2026-06-09 03:58:19.618] [32mhttp[39m: PUT /api/cities/ra444anqua4abzysgqrfsfu0?locale=en&status=published (20 ms) 200
+[2026-06-09 03:58:21.329] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (11 ms) 200
+[2026-06-09 03:58:23.400] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:23.615] [32mhttp[39m: POST /api/upload (223 ms) 201
+[2026-06-09 03:58:23.630] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (12 ms) 200
+[2026-06-09 03:58:23.664] [32mhttp[39m: POST /api/places?locale=tr&status=published (31 ms) 201
+[2026-06-09 03:58:23.680] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (10 ms) 200
+[2026-06-09 03:58:23.716] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=en&status=published (31 ms) 200
+[2026-06-09 03:58:25.370] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (10 ms) 200
+[2026-06-09 03:58:27.411] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:27.654] [32mhttp[39m: POST /api/upload (248 ms) 201
+[2026-06-09 03:58:27.669] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (11 ms) 200
+[2026-06-09 03:58:27.706] [32mhttp[39m: POST /api/places?locale=tr&status=published (34 ms) 201
+[2026-06-09 03:58:27.722] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 03:58:27.757] [32mhttp[39m: PUT /api/places/lg225uu3hxx6jcpepexdoekx?locale=en&status=published (31 ms) 200
+[2026-06-09 03:58:29.453] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 03:58:31.505] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:31.713] [32mhttp[39m: POST /api/upload (214 ms) 201
+[2026-06-09 03:58:31.725] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (9 ms) 200
+[2026-06-09 03:58:31.756] [32mhttp[39m: POST /api/places?locale=tr&status=published (28 ms) 201
+[2026-06-09 03:58:31.770] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 03:58:31.805] [32mhttp[39m: PUT /api/places/zzlqdsxo343e0f29i9fzenln?locale=en&status=published (30 ms) 200
+[2026-06-09 03:58:33.333] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 03:58:35.399] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:35.670] [32mhttp[39m: POST /api/upload (275 ms) 201
+[2026-06-09 03:58:35.683] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (9 ms) 200
+[2026-06-09 03:58:35.713] [32mhttp[39m: POST /api/places?locale=tr&status=published (27 ms) 201
+[2026-06-09 03:58:35.735] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (14 ms) 200
+[2026-06-09 03:58:35.766] [32mhttp[39m: PUT /api/places/dibgykx53asifoj1rod17g9w?locale=en&status=published (25 ms) 200
+[2026-06-09 03:58:37.104] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 03:58:39.168] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:41.578] [32mhttp[39m: POST /api/upload (2422 ms) 201
+[2026-06-09 03:58:41.589] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (7 ms) 200
+[2026-06-09 03:58:41.617] [32mhttp[39m: POST /api/places?locale=tr&status=published (24 ms) 201
+[2026-06-09 03:58:41.631] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 03:58:41.662] [32mhttp[39m: PUT /api/places/xl6t91te045q81piw3kdru2m?locale=en&status=published (26 ms) 200
+[2026-06-09 03:58:43.137] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (7 ms) 200
+[2026-06-09 03:58:45.197] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:45.396] [32mhttp[39m: POST /api/upload (204 ms) 201
+[2026-06-09 03:58:45.408] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (9 ms) 200
+[2026-06-09 03:58:45.433] [32mhttp[39m: POST /api/places?locale=tr&status=published (22 ms) 201
+[2026-06-09 03:58:45.447] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 03:58:45.477] [32mhttp[39m: PUT /api/places/hm3kbmm9uvkj8b1aufqoajm0?locale=en&status=published (25 ms) 200
+[2026-06-09 03:58:46.894] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 03:58:48.934] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:49.136] [32mhttp[39m: POST /api/upload (206 ms) 201
+[2026-06-09 03:58:49.148] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 03:58:49.174] [32mhttp[39m: POST /api/places?locale=tr&status=published (24 ms) 201
+[2026-06-09 03:58:49.187] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (7 ms) 200
+[2026-06-09 03:58:49.217] [32mhttp[39m: PUT /api/places/hewpru4wh67o12395e63w4mb?locale=en&status=published (25 ms) 200
+[2026-06-09 03:58:51.229] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 03:58:53.275] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:53.493] [32mhttp[39m: POST /api/upload (222 ms) 201
+[2026-06-09 03:58:53.508] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (12 ms) 200
+[2026-06-09 03:58:53.538] [32mhttp[39m: POST /api/places?locale=tr&status=published (27 ms) 201
+[2026-06-09 03:58:53.550] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (9 ms) 200
+[2026-06-09 03:58:53.581] [32mhttp[39m: PUT /api/places/ee0ti1qaof5cz1apc1wueps5?locale=en&status=published (26 ms) 200
+[2026-06-09 03:58:54.849] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 03:58:56.891] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:58:57.108] [32mhttp[39m: POST /api/upload (223 ms) 201
+[2026-06-09 03:58:57.139] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (13 ms) 200
+[2026-06-09 03:58:57.173] [32mhttp[39m: POST /api/places?locale=tr&status=published (31 ms) 201
+[2026-06-09 03:58:57.189] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 03:58:57.219] [32mhttp[39m: PUT /api/places/fuzed7u9ni4ess0o44tjnwcj?locale=en&status=published (26 ms) 200
+[2026-06-09 03:58:58.581] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 03:59:00.618] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:59:00.764] [32mhttp[39m: POST /api/upload (151 ms) 201
+[2026-06-09 03:59:00.775] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 03:59:00.804] [32mhttp[39m: POST /api/places?locale=tr&status=published (26 ms) 201
+[2026-06-09 03:59:00.817] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (7 ms) 200
+[2026-06-09 03:59:00.848] [32mhttp[39m: PUT /api/places/fkiv1rljj55bndcg4t46zxdk?locale=en&status=published (26 ms) 200
+[2026-06-09 03:59:02.255] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (9 ms) 200
+[2026-06-09 03:59:04.312] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:59:04.610] [32mhttp[39m: POST /api/upload (302 ms) 201
+[2026-06-09 03:59:04.627] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (14 ms) 200
+[2026-06-09 03:59:04.660] [32mhttp[39m: POST /api/places?locale=tr&status=published (30 ms) 201
+[2026-06-09 03:59:04.675] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (9 ms) 200
+[2026-06-09 03:59:04.705] [32mhttp[39m: PUT /api/places/cp2aqpj2poft3i8147dihtaf?locale=en&status=published (25 ms) 200
+[2026-06-09 03:59:06.302] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (13 ms) 200
+[2026-06-09 03:59:08.342] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:59:08.568] [32mhttp[39m: POST /api/upload (231 ms) 201
+[2026-06-09 03:59:08.581] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (10 ms) 200
+[2026-06-09 03:59:08.614] [32mhttp[39m: POST /api/places?locale=tr&status=published (30 ms) 201
+[2026-06-09 03:59:08.634] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (9 ms) 200
+[2026-06-09 03:59:08.664] [32mhttp[39m: PUT /api/places/r471kwn4gfcc2cnw3ofcb8nf?locale=en&status=published (26 ms) 200
+[2026-06-09 03:59:10.206] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (8 ms) 200
+[2026-06-09 03:59:12.233] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:59:12.443] [32mhttp[39m: POST /api/upload (215 ms) 201
+[2026-06-09 03:59:12.453] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (7 ms) 200
+[2026-06-09 03:59:12.479] [32mhttp[39m: POST /api/places?locale=tr&status=published (23 ms) 201
+[2026-06-09 03:59:12.493] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (7 ms) 200
+[2026-06-09 03:59:12.522] [32mhttp[39m: PUT /api/places/i31nch4w6x3dyslu3rg9fmcx?locale=en&status=published (25 ms) 200
+[2026-06-09 03:59:14.017] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (7 ms) 200
+[2026-06-09 03:59:16.084] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:59:16.311] [32mhttp[39m: POST /api/upload (232 ms) 201
+[2026-06-09 03:59:16.325] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (10 ms) 200
+[2026-06-09 03:59:16.359] [32mhttp[39m: POST /api/places?locale=tr&status=published (30 ms) 201
+[2026-06-09 03:59:16.377] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (11 ms) 200
+[2026-06-09 03:59:16.413] [32mhttp[39m: PUT /api/places/rn1kbgdbm2jua089h3s3vhpe?locale=en&status=published (31 ms) 200
+[2026-06-09 03:59:17.708] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (10 ms) 200
+[2026-06-09 03:59:19.748] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 03:59:19.943] [32mhttp[39m: POST /api/upload (200 ms) 201
+[2026-06-09 03:59:19.953] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (7 ms) 200
+[2026-06-09 03:59:19.979] [32mhttp[39m: POST /api/places?locale=tr&status=published (24 ms) 201
+[2026-06-09 03:59:19.995] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (9 ms) 200
+[2026-06-09 03:59:20.022] [32mhttp[39m: PUT /api/places/cvl3qsi6qe5rlz9p87vul0p1?locale=en&status=published (23 ms) 200
+[2026-06-09 04:00:35.381] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=100&sort=ad%3Aasc (8 ms) 200
+[2026-06-09 04:00:37.440] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200&fields%5B0%5D=documentId (7 ms) 200
+[2026-06-09 04:00:39.510] [32mhttp[39m: GET /api/places?filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd&locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&sort=puan%3Adesc (18 ms) 200
+[2026-06-09 04:00:42.184] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_ef5375c6ad.jpg (2 ms) 200
+[2026-06-09 04:00:42.509] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_ef5375c6ad.jpg (2 ms) 200
+[2026-06-09 04:00:51.841] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_ef5375c6ad.jpg (2 ms) 200
+[2026-06-09 04:01:22.082] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_ef5375c6ad.jpg (2 ms) 200
+[2026-06-09 04:01:31.216] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_ef5375c6ad.jpg (2 ms) 200
+[2026-06-09 04:02:00.873] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=100&sort=ad%3Aasc (9 ms) 200
+[2026-06-09 04:02:02.898] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200&fields%5B0%5D=documentId (4 ms) 200
+[2026-06-09 04:02:04.947] [32mhttp[39m: GET /api/places?filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd&locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&sort=puan%3Adesc (10 ms) 200
+[2026-06-09 04:02:05.803] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_ef5375c6ad.jpg (1 ms) 200
+[2026-06-09 04:02:35.930] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=200 (35 ms) 200
+[2026-06-09 04:02:52.904] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=200 (26 ms) 200
+[2026-06-09 04:03:18.285] [32mhttp[39m: GET /api/cities?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=500 (11 ms) 200
+[2026-06-09 04:03:20.371] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=500 (32 ms) 200
+[2026-06-09 04:03:31.440] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=1 (7 ms) 200
+[2026-06-09 04:05:17.148] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=10 (6 ms) 200
+[2026-06-09 04:05:19.213] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (36 ms) 200
+[2026-06-09 04:05:21.291] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (34 ms) 200
+[2026-06-09 04:05:23.374] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (37 ms) 200
+[2026-06-09 04:05:25.456] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (36 ms) 200
+[2026-06-09 04:05:27.530] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (34 ms) 200
+[2026-06-09 04:05:29.602] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (34 ms) 200
+[2026-06-09 04:05:31.690] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (34 ms) 200
+[2026-06-09 04:05:54.171] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=200&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (14 ms) 200
+[2026-06-09 04:06:09.611] [32mhttp[39m: GET /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published&populate=%2A (7 ms) 200
+[2026-06-09 04:06:24.771] [32mhttp[39m: GET /api/places/lg225uu3hxx6jcpepexdoekx?locale=tr&status=published&populate=%2A (6 ms) 200
+[2026-06-09 04:06:26.821] [32mhttp[39m: GET /api/places/zzlqdsxo343e0f29i9fzenln?locale=tr&status=published&populate=%2A (7 ms) 200
+[2026-06-09 04:06:28.887] [32mhttp[39m: GET /api/places/cp2aqpj2poft3i8147dihtaf?locale=tr&status=published&populate=%2A (10 ms) 200
+[2026-06-09 04:08:16.624] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (7 ms) 200
+[2026-06-09 04:08:16.649] [32mhttp[39m: PUT /api/cities/l6hbev586rkrpbtbeoswc3f4?locale=tr&status=published (22 ms) 200
+[2026-06-09 04:08:16.662] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (9 ms) 200
+[2026-06-09 04:08:16.691] [32mhttp[39m: PUT /api/cities/xic9oxflm1nzoy6munk678f5?locale=en&status=published (24 ms) 200
+[2026-06-09 04:08:17.371] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (6 ms) 200
+[2026-06-09 04:08:17.394] [32mhttp[39m: PUT /api/cities/sfuvo24o4od7yn38q23ya9b9?locale=tr&status=published (19 ms) 200
+[2026-06-09 04:08:17.407] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (7 ms) 200
+[2026-06-09 04:08:17.430] [32mhttp[39m: PUT /api/cities/tuog7alru3687k8f0bxtb1rd?locale=en&status=published (18 ms) 200
+[2026-06-09 04:08:18.137] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (8 ms) 200
+[2026-06-09 04:08:18.162] [32mhttp[39m: PUT /api/cities/bukf6o29vskabhkbi2kiqcrd?locale=tr&status=published (21 ms) 200
+[2026-06-09 04:08:18.173] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (6 ms) 200
+[2026-06-09 04:08:18.197] [32mhttp[39m: PUT /api/cities/jzvcuz7cmn6i8t09s6cgz9dj?locale=en&status=published (19 ms) 200
+[2026-06-09 04:08:18.889] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (7 ms) 200
+[2026-06-09 04:08:18.911] [32mhttp[39m: PUT /api/cities/wgw5zu0rt6ebusmm5yveoy55?locale=tr&status=published (19 ms) 200
+[2026-06-09 04:08:18.922] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (5 ms) 200
+[2026-06-09 04:08:18.945] [32mhttp[39m: PUT /api/cities/ra444anqua4abzysgqrfsfu0?locale=en&status=published (19 ms) 200
+[2026-06-09 04:08:20.223] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (11 ms) 200
+[2026-06-09 04:08:22.272] [32mhttp[39m: GET /uploads/trabzon_ayasofya_muzesi_3b3a404ecb.jpg (2 ms) 200
+[2026-06-09 04:08:22.285] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (10 ms) 200
+[2026-06-09 04:08:22.321] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published (33 ms) 200
+[2026-06-09 04:08:22.338] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (9 ms) 200
+[2026-06-09 04:08:22.375] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=en&status=published (34 ms) 200
+[2026-06-09 04:08:23.936] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 04:08:25.996] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:26.166] [32mhttp[39m: POST /api/upload (175 ms) 201
+[2026-06-09 04:08:26.176] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (7 ms) 200
+[2026-06-09 04:08:26.201] [32mhttp[39m: POST /api/places?locale=tr&status=published (22 ms) 201
+[2026-06-09 04:08:26.215] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 04:08:26.243] [32mhttp[39m: PUT /api/places/vvw8idq7wxzy2bblhl1if3hw?locale=en&status=published (24 ms) 200
+[2026-06-09 04:08:27.862] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 04:08:29.924] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:30.207] [32mhttp[39m: POST /api/upload (290 ms) 201
+[2026-06-09 04:08:30.223] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (12 ms) 200
+[2026-06-09 04:08:30.258] [32mhttp[39m: POST /api/places?locale=tr&status=published (32 ms) 201
+[2026-06-09 04:08:30.279] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (13 ms) 200
+[2026-06-09 04:08:30.322] [32mhttp[39m: PUT /api/places/wmf4f3ieahctrsn02bm46dvf?locale=en&status=published (39 ms) 200
+[2026-06-09 04:08:32.121] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (8 ms) 200
+[2026-06-09 04:08:34.216] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:34.553] [32mhttp[39m: POST /api/upload (342 ms) 201
+[2026-06-09 04:08:34.566] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (10 ms) 200
+[2026-06-09 04:08:34.598] [32mhttp[39m: POST /api/places?locale=tr&status=published (29 ms) 201
+[2026-06-09 04:08:34.612] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (10 ms) 200
+[2026-06-09 04:08:34.653] [32mhttp[39m: PUT /api/places/mhkqcdp539tj4yhztxd4scdl?locale=en&status=published (32 ms) 200
+[2026-06-09 04:08:36.191] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (7 ms) 200
+[2026-06-09 04:08:38.251] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:40.723] [32mhttp[39m: POST /api/upload (2481 ms) 201
+[2026-06-09 04:08:40.739] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (12 ms) 200
+[2026-06-09 04:08:40.768] [32mhttp[39m: POST /api/places?locale=tr&status=published (25 ms) 201
+[2026-06-09 04:08:40.783] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (9 ms) 200
+[2026-06-09 04:08:40.815] [32mhttp[39m: PUT /api/places/uyx9aeoqbhvzcf03tz5qg5oi?locale=en&status=published (27 ms) 200
+[2026-06-09 04:08:42.307] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (7 ms) 200
+[2026-06-09 04:08:44.378] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:44.613] [32mhttp[39m: POST /api/upload (240 ms) 201
+[2026-06-09 04:08:44.624] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 04:08:44.652] [32mhttp[39m: POST /api/places?locale=tr&status=published (26 ms) 201
+[2026-06-09 04:08:44.667] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (9 ms) 200
+[2026-06-09 04:08:44.696] [32mhttp[39m: PUT /api/places/qczy2t0fqpnz5xlwjs1dtygw?locale=en&status=published (25 ms) 200
+[2026-06-09 04:08:46.224] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (7 ms) 200
+[2026-06-09 04:08:48.289] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:48.520] [32mhttp[39m: POST /api/upload (235 ms) 201
+[2026-06-09 04:08:48.531] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 04:08:48.556] [32mhttp[39m: POST /api/places?locale=tr&status=published (23 ms) 201
+[2026-06-09 04:08:48.568] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (7 ms) 200
+[2026-06-09 04:08:48.598] [32mhttp[39m: PUT /api/places/dsf8d3u4kterxal6wbp9g5du?locale=en&status=published (24 ms) 200
+[2026-06-09 04:08:50.345] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 04:08:52.428] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:52.664] [32mhttp[39m: POST /api/upload (240 ms) 201
+[2026-06-09 04:08:52.675] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 04:08:52.703] [32mhttp[39m: POST /api/places?locale=tr&status=published (25 ms) 201
+[2026-06-09 04:08:52.718] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (9 ms) 200
+[2026-06-09 04:08:52.751] [32mhttp[39m: PUT /api/places/sdnt3zj911de0k7op1jftgq1?locale=en&status=published (28 ms) 200
+[2026-06-09 04:08:54.095] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:08:56.146] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:08:56.380] [32mhttp[39m: POST /api/upload (240 ms) 201
+[2026-06-09 04:08:56.391] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:08:56.417] [32mhttp[39m: POST /api/places?locale=tr&status=published (23 ms) 201
+[2026-06-09 04:08:56.432] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:08:56.461] [32mhttp[39m: PUT /api/places/cdnoi2exk0pii19vnbatwgx4?locale=en&status=published (25 ms) 200
+[2026-06-09 04:08:57.999] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:09:00.053] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:09:00.232] [32mhttp[39m: POST /api/upload (183 ms) 201
+[2026-06-09 04:09:00.244] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:09:00.271] [32mhttp[39m: POST /api/places?locale=tr&status=published (24 ms) 201
+[2026-06-09 04:09:00.285] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:09:00.316] [32mhttp[39m: PUT /api/places/yaqv47szbcdk37agt7qete8q?locale=en&status=published (27 ms) 200
+[2026-06-09 04:09:01.902] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (10 ms) 200
+[2026-06-09 04:09:03.957] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:09:04.294] [32mhttp[39m: POST /api/upload (343 ms) 201
+[2026-06-09 04:09:04.305] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:09:04.335] [32mhttp[39m: POST /api/places?locale=tr&status=published (27 ms) 201
+[2026-06-09 04:09:04.350] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:09:04.378] [32mhttp[39m: PUT /api/places/fub4gcdk1nnybkr9ea48q1kg?locale=en&status=published (24 ms) 200
+[2026-06-09 04:09:05.666] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (9 ms) 200
+[2026-06-09 04:09:07.729] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:09:07.970] [32mhttp[39m: POST /api/upload (245 ms) 201
+[2026-06-09 04:09:07.981] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:09:08.007] [32mhttp[39m: POST /api/places?locale=tr&status=published (23 ms) 201
+[2026-06-09 04:09:08.021] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (8 ms) 200
+[2026-06-09 04:09:08.052] [32mhttp[39m: PUT /api/places/or6hx6mxkxy28eszogzrd4dr?locale=en&status=published (26 ms) 200
+[2026-06-09 04:09:09.400] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (10 ms) 200
+[2026-06-09 04:09:11.465] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:09:11.696] [32mhttp[39m: POST /api/upload (235 ms) 201
+[2026-06-09 04:09:11.709] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (10 ms) 200
+[2026-06-09 04:09:11.735] [32mhttp[39m: POST /api/places?locale=tr&status=published (23 ms) 201
+[2026-06-09 04:09:11.748] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (7 ms) 200
+[2026-06-09 04:09:11.776] [32mhttp[39m: PUT /api/places/zvjf3ypxhol259od78hrme5h?locale=en&status=published (24 ms) 200
+[2026-06-09 04:09:12.990] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (7 ms) 200
+[2026-06-09 04:09:15.058] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:09:15.293] [32mhttp[39m: POST /api/upload (240 ms) 201
+[2026-06-09 04:09:15.304] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (8 ms) 200
+[2026-06-09 04:09:15.329] [32mhttp[39m: POST /api/places?locale=tr&status=published (22 ms) 201
+[2026-06-09 04:09:15.343] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (8 ms) 200
+[2026-06-09 04:09:15.371] [32mhttp[39m: PUT /api/places/e94jhie1uw8bbfth1j72iqra?locale=en&status=published (24 ms) 200
+[2026-06-09 04:09:16.552] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (7 ms) 200
+[2026-06-09 04:09:18.626] [33mwarn[39m: No upload security configuration found. Consider configuring plugin.upload.security for enhanced file validation.
+[2026-06-09 04:09:18.851] [32mhttp[39m: POST /api/upload (230 ms) 201
+[2026-06-09 04:09:18.862] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (8 ms) 200
+[2026-06-09 04:09:18.887] [32mhttp[39m: POST /api/places?locale=tr&status=published (23 ms) 201
+[2026-06-09 04:09:18.901] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=1&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (9 ms) 200
+[2026-06-09 04:09:18.932] [32mhttp[39m: PUT /api/places/vf2n7nrd1n11a9bx9gv4elmn?locale=en&status=published (27 ms) 200
+[2026-06-09 04:09:18.974] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200&populate=%2A (37 ms) 200
+[2026-06-09 04:09:18.994] [32mhttp[39m: DELETE /api/places/nmf959lr5gobre5qwcif9o8c (11 ms) 204
+[2026-06-09 04:09:19.009] [32mhttp[39m: DELETE /api/places/e7k0hre1k37m3mt39u0h3q11 (10 ms) 204
+[2026-06-09 04:09:19.025] [32mhttp[39m: DELETE /api/places/lg225uu3hxx6jcpepexdoekx (10 ms) 204
+[2026-06-09 04:09:19.042] [32mhttp[39m: DELETE /api/places/rwynftryfqgx8ui52mgf8l1i (11 ms) 204
+[2026-06-09 04:09:19.057] [32mhttp[39m: DELETE /api/places/zzlqdsxo343e0f29i9fzenln (10 ms) 204
+[2026-06-09 04:09:19.074] [32mhttp[39m: DELETE /api/places/d9oyjyafihd2d0os7jo9314p (11 ms) 204
+[2026-06-09 04:09:19.091] [32mhttp[39m: DELETE /api/places/dibgykx53asifoj1rod17g9w (11 ms) 204
+[2026-06-09 04:09:19.110] [32mhttp[39m: DELETE /api/places/zixuu13yllg3i5k87099hsf9 (12 ms) 204
+[2026-06-09 04:09:19.128] [32mhttp[39m: DELETE /api/places/xl6t91te045q81piw3kdru2m (11 ms) 204
+[2026-06-09 04:09:19.145] [32mhttp[39m: DELETE /api/places/qoxcl0e79z80e29ea1ten2o6 (10 ms) 204
+[2026-06-09 04:09:19.163] [32mhttp[39m: DELETE /api/places/hm3kbmm9uvkj8b1aufqoajm0 (11 ms) 204
+[2026-06-09 04:09:19.181] [32mhttp[39m: DELETE /api/places/gea5ymst5nc1usz1wolq42s5 (10 ms) 204
+[2026-06-09 04:09:19.199] [32mhttp[39m: DELETE /api/places/hewpru4wh67o12395e63w4mb (11 ms) 204
+[2026-06-09 04:09:19.215] [32mhttp[39m: DELETE /api/places/qkpv2xrpqz5c8jtlx4kl8chy (11 ms) 204
+[2026-06-09 04:09:19.232] [32mhttp[39m: DELETE /api/places/ee0ti1qaof5cz1apc1wueps5 (11 ms) 204
+[2026-06-09 04:09:19.253] [32mhttp[39m: DELETE /api/places/ak9f6rpantsbdnsraz25frb3 (11 ms) 204
+[2026-06-09 04:09:19.270] [32mhttp[39m: DELETE /api/places/fuzed7u9ni4ess0o44tjnwcj (10 ms) 204
+[2026-06-09 04:09:19.286] [32mhttp[39m: DELETE /api/places/qpmtve40d7fvw58yky4a997g (10 ms) 204
+[2026-06-09 04:09:19.305] [32mhttp[39m: DELETE /api/places/fkiv1rljj55bndcg4t46zxdk (12 ms) 204
+[2026-06-09 04:09:19.323] [32mhttp[39m: DELETE /api/places/wenwkhbwxgcnnjvyiylufz9e (12 ms) 204
+[2026-06-09 04:09:19.342] [32mhttp[39m: DELETE /api/places/cp2aqpj2poft3i8147dihtaf (11 ms) 204
+[2026-06-09 04:09:19.360] [32mhttp[39m: DELETE /api/places/u7w4bg9xabs7z2nxpx7jfzw7 (12 ms) 204
+[2026-06-09 04:09:19.380] [32mhttp[39m: DELETE /api/places/r471kwn4gfcc2cnw3ofcb8nf (11 ms) 204
+[2026-06-09 04:09:19.400] [32mhttp[39m: DELETE /api/places/ngonq6m5h6uzw26zb2eh087c (11 ms) 204
+[2026-06-09 04:09:19.421] [32mhttp[39m: DELETE /api/places/i31nch4w6x3dyslu3rg9fmcx (12 ms) 204
+[2026-06-09 04:09:19.436] [32mhttp[39m: DELETE /api/places/cugshirbixt0zrpspwr2d6t2 (12 ms) 204
+[2026-06-09 04:09:19.450] [32mhttp[39m: DELETE /api/places/rn1kbgdbm2jua089h3s3vhpe (11 ms) 204
+[2026-06-09 04:09:19.463] [32mhttp[39m: DELETE /api/places/haamfow2454rezn92ahl0hk9 (11 ms) 204
+[2026-06-09 04:09:19.486] [32mhttp[39m: DELETE /api/places/cvl3qsi6qe5rlz9p87vul0p1 (10 ms) 204
+[2026-06-09 04:09:37.011] [32mhttp[39m: GET /api/cities?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=500 (8 ms) 200
+[2026-06-09 04:09:39.069] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=500 (16 ms) 200
+[2026-06-09 04:11:41.954] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (6 ms) 200
+[2026-06-09 04:11:41.977] [32mhttp[39m: PUT /api/cities/l6hbev586rkrpbtbeoswc3f4?locale=tr&status=published (20 ms) 200
+[2026-06-09 04:11:41.989] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Trabzon (6 ms) 200
+[2026-06-09 04:11:42.013] [32mhttp[39m: PUT /api/cities/xic9oxflm1nzoy6munk678f5?locale=en&status=published (19 ms) 200
+[2026-06-09 04:11:42.731] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (5 ms) 200
+[2026-06-09 04:11:42.752] [32mhttp[39m: PUT /api/cities/sfuvo24o4od7yn38q23ya9b9?locale=tr&status=published (18 ms) 200
+[2026-06-09 04:11:42.764] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=%C4%B0stanbul (6 ms) 200
+[2026-06-09 04:11:42.787] [32mhttp[39m: PUT /api/cities/tuog7alru3687k8f0bxtb1rd?locale=en&status=published (19 ms) 200
+[2026-06-09 04:11:43.516] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (6 ms) 200
+[2026-06-09 04:11:43.537] [32mhttp[39m: PUT /api/cities/bukf6o29vskabhkbi2kiqcrd?locale=tr&status=published (18 ms) 200
+[2026-06-09 04:11:43.549] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Ankara (5 ms) 200
+[2026-06-09 04:11:43.571] [32mhttp[39m: PUT /api/cities/jzvcuz7cmn6i8t09s6cgz9dj?locale=en&status=published (18 ms) 200
+[2026-06-09 04:11:44.304] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (6 ms) 200
+[2026-06-09 04:11:44.326] [32mhttp[39m: PUT /api/cities/wgw5zu0rt6ebusmm5yveoy55?locale=tr&status=published (19 ms) 200
+[2026-06-09 04:11:44.337] [32mhttp[39m: GET /api/cities?locale=en&status=published&pagination%5BpageSize%5D=1&filters%5Bad%5D%5B%24eq%5D=Antalya (6 ms) 200
+[2026-06-09 04:11:44.359] [32mhttp[39m: PUT /api/cities/ra444anqua4abzysgqrfsfu0?locale=en&status=published (18 ms) 200
+[2026-06-09 04:11:45.787] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi (9 ms) 200
+[2026-06-09 04:11:47.829] [32mhttp[39m: GET /uploads/trabzon_ayasofya_muzesi_3b3a404ecb.jpg (2 ms) 200
+[2026-06-09 04:11:47.863] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=tr&status=published (32 ms) 200
+[2026-06-09 04:11:47.880] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya+M%C3%BCzesi (9 ms) 200
+[2026-06-09 04:11:47.916] [32mhttp[39m: PUT /api/places/u8400xlwhdv15n6ovt7114u0?locale=en&status=published (31 ms) 200
+[2026-06-09 04:11:49.536] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1 (9 ms) 200
+[2026-06-09 04:11:51.594] [32mhttp[39m: GET /uploads/trabzon_sumela_manastr_5affd8bafa.jpg (1 ms) 200
+[2026-06-09 04:11:51.633] [32mhttp[39m: PUT /api/places/vvw8idq7wxzy2bblhl1if3hw?locale=tr&status=published (35 ms) 200
+[2026-06-09 04:11:51.654] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=S%C3%BCmela+Manast%C4%B1r%C4%B1 (14 ms) 200
+[2026-06-09 04:11:51.692] [32mhttp[39m: PUT /api/places/vvw8idq7wxzy2bblhl1if3hw?locale=en&status=published (32 ms) 200
+[2026-06-09 04:11:53.465] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l (13 ms) 200
+[2026-06-09 04:11:55.501] [32mhttp[39m: GET /uploads/trabzon_uzungol_519731f063.jpg (1 ms) 200
+[2026-06-09 04:11:55.540] [32mhttp[39m: PUT /api/places/wmf4f3ieahctrsn02bm46dvf?locale=tr&status=published (35 ms) 200
+[2026-06-09 04:11:55.558] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Uzung%C3%B6l (10 ms) 200
+[2026-06-09 04:11:55.599] [32mhttp[39m: PUT /api/places/wmf4f3ieahctrsn02bm46dvf?locale=en&status=published (35 ms) 200
+[2026-06-09 04:11:56.875] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC (10 ms) 200
+[2026-06-09 04:11:58.930] [32mhttp[39m: GET /uploads/trabzon_ataturk_kosku_8c228c6b66.jpg (2 ms) 200
+[2026-06-09 04:11:58.971] [32mhttp[39m: PUT /api/places/mhkqcdp539tj4yhztxd4scdl?locale=tr&status=published (37 ms) 200
+[2026-06-09 04:11:58.989] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Atat%C3%BCrk+K%C3%B6%C5%9Fk%C3%BC (11 ms) 200
+[2026-06-09 04:11:59.045] [32mhttp[39m: PUT /api/places/mhkqcdp539tj4yhztxd4scdl?locale=en&status=published (48 ms) 200
+[2026-06-09 04:12:00.428] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe (11 ms) 200
+[2026-06-09 04:12:02.458] [32mhttp[39m: GET /uploads/trabzon_boztepe_c64472e716.jpg (2 ms) 200
+[2026-06-09 04:12:02.491] [32mhttp[39m: PUT /api/places/uyx9aeoqbhvzcf03tz5qg5oi?locale=tr&status=published (28 ms) 200
+[2026-06-09 04:12:02.504] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Boztepe (8 ms) 200
+[2026-06-09 04:12:02.536] [32mhttp[39m: PUT /api/places/uyx9aeoqbhvzcf03tz5qg5oi?locale=en&status=published (27 ms) 200
+[2026-06-09 04:12:03.897] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya (8 ms) 200
+[2026-06-09 04:12:05.926] [32mhttp[39m: GET /uploads/istanbul_ayasofya_7ca6ec3ab1.jpg (1 ms) 200
+[2026-06-09 04:12:05.955] [32mhttp[39m: PUT /api/places/qczy2t0fqpnz5xlwjs1dtygw?locale=tr&status=published (27 ms) 200
+[2026-06-09 04:12:05.968] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ayasofya (8 ms) 200
+[2026-06-09 04:12:05.999] [32mhttp[39m: PUT /api/places/qczy2t0fqpnz5xlwjs1dtygw?locale=en&status=published (28 ms) 200
+[2026-06-09 04:12:07.238] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1 (7 ms) 200
+[2026-06-09 04:12:09.270] [32mhttp[39m: GET /uploads/istanbul_topkap_saray_9289d88f8f.jpg (1 ms) 200
+[2026-06-09 04:12:09.299] [32mhttp[39m: PUT /api/places/dsf8d3u4kterxal6wbp9g5du?locale=tr&status=published (26 ms) 200
+[2026-06-09 04:12:09.308] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Topkap%C4%B1+Saray%C4%B1 (7 ms) 200
+[2026-06-09 04:12:09.343] [32mhttp[39m: PUT /api/places/dsf8d3u4kterxal6wbp9g5du?locale=en&status=published (29 ms) 200
+[2026-06-09 04:12:11.050] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1 (8 ms) 200
+[2026-06-09 04:12:13.073] [32mhttp[39m: GET /uploads/istanbul_kapalcars_077eb46c0e.jpg (1 ms) 200
+[2026-06-09 04:12:13.105] [32mhttp[39m: PUT /api/places/sdnt3zj911de0k7op1jftgq1?locale=tr&status=published (29 ms) 200
+[2026-06-09 04:12:13.119] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1 (9 ms) 200
+[2026-06-09 04:12:13.151] [32mhttp[39m: PUT /api/places/sdnt3zj911de0k7op1jftgq1?locale=en&status=published (28 ms) 200
+[2026-06-09 04:12:14.344] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi (7 ms) 200
+[2026-06-09 04:12:16.381] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_100d93a893.jpg (1 ms) 200
+[2026-06-09 04:12:16.412] [32mhttp[39m: PUT /api/places/cdnoi2exk0pii19vnbatwgx4?locale=tr&status=published (27 ms) 200
+[2026-06-09 04:12:16.426] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=An%C4%B1tkabir+Atat%C3%BCrk+ve+Kurtulu%C5%9F+Sava%C5%9F%C4%B1+M%C3%BCzesi (8 ms) 200
+[2026-06-09 04:12:16.456] [32mhttp[39m: PUT /api/places/cdnoi2exk0pii19vnbatwgx4?locale=en&status=published (27 ms) 200
+[2026-06-09 04:12:18.029] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi (7 ms) 200
+[2026-06-09 04:12:20.068] [32mhttp[39m: GET /uploads/ankara_anadolu_medeniyetleri_muzesi_b16e8dc3d6.jpg (2 ms) 200
+[2026-06-09 04:12:20.102] [32mhttp[39m: PUT /api/places/yaqv47szbcdk37agt7qete8q?locale=tr&status=published (31 ms) 200
+[2026-06-09 04:12:20.117] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Anadolu+Medeniyetleri+M%C3%BCzesi (9 ms) 200
+[2026-06-09 04:12:20.152] [32mhttp[39m: PUT /api/places/yaqv47szbcdk37agt7qete8q?locale=en&status=published (29 ms) 200
+[2026-06-09 04:12:21.498] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi (7 ms) 200
+[2026-06-09 04:12:23.530] [32mhttp[39m: GET /uploads/ankara_ankara_kalesi_be530538bc.jpg (2 ms) 200
+[2026-06-09 04:12:23.559] [32mhttp[39m: PUT /api/places/fub4gcdk1nnybkr9ea48q1kg?locale=tr&status=published (27 ms) 200
+[2026-06-09 04:12:23.572] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Ankara+Kalesi (7 ms) 200
+[2026-06-09 04:12:23.600] [32mhttp[39m: PUT /api/places/fub4gcdk1nnybkr9ea48q1kg?locale=en&status=published (24 ms) 200
+[2026-06-09 04:12:25.055] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti (9 ms) 200
+[2026-06-09 04:12:27.081] [32mhttp[39m: GET /uploads/ankara_gordion_antik_kenti_934adbf482.jpg (1 ms) 200
+[2026-06-09 04:12:27.111] [32mhttp[39m: PUT /api/places/or6hx6mxkxy28eszogzrd4dr?locale=tr&status=published (27 ms) 200
+[2026-06-09 04:12:27.123] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Gordion+Antik+Kenti (7 ms) 200
+[2026-06-09 04:12:27.159] [32mhttp[39m: PUT /api/places/or6hx6mxkxy28eszogzrd4dr?locale=en&status=published (32 ms) 200
+[2026-06-09 04:12:28.654] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i (7 ms) 200
+[2026-06-09 04:12:30.669] [32mhttp[39m: GET /uploads/antalya_kaleici_7d712fc19c.jpg (1 ms) 200
+[2026-06-09 04:12:30.698] [32mhttp[39m: PUT /api/places/zvjf3ypxhol259od78hrme5h?locale=tr&status=published (26 ms) 200
+[2026-06-09 04:12:30.713] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Kalei%C3%A7i (8 ms) 200
+[2026-06-09 04:12:30.743] [32mhttp[39m: PUT /api/places/zvjf3ypxhol259od78hrme5h?locale=en&status=published (26 ms) 200
+[2026-06-09 04:12:32.018] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos (7 ms) 200
+[2026-06-09 04:12:34.056] [32mhttp[39m: GET /uploads/antalya_aspendos_7f6f8678fc.jpg (2 ms) 200
+[2026-06-09 04:12:34.085] [32mhttp[39m: PUT /api/places/e94jhie1uw8bbfth1j72iqra?locale=tr&status=published (26 ms) 200
+[2026-06-09 04:12:34.098] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=Aspendos (7 ms) 200
+[2026-06-09 04:12:34.128] [32mhttp[39m: PUT /api/places/e94jhie1uw8bbfth1j72iqra?locale=en&status=published (26 ms) 200
+[2026-06-09 04:12:35.299] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi (8 ms) 200
+[2026-06-09 04:12:37.337] [32mhttp[39m: GET /uploads/antalya_duden_selalesi_686853880d.jpg (2 ms) 200
+[2026-06-09 04:12:37.365] [32mhttp[39m: PUT /api/places/vf2n7nrd1n11a9bx9gv4elmn?locale=tr&status=published (26 ms) 200
+[2026-06-09 04:12:37.378] [32mhttp[39m: GET /api/places?locale=en&status=published&pagination%5BpageSize%5D=50&populate=%2A&filters%5Bmekan_adi%5D%5B%24eq%5D=D%C3%BCden+%C5%9Eelalesi (8 ms) 200
+[2026-06-09 04:12:37.409] [32mhttp[39m: PUT /api/places/vf2n7nrd1n11a9bx9gv4elmn?locale=en&status=published (26 ms) 200
+[2026-06-09 04:12:37.427] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200&populate=%2A (13 ms) 200
+[2026-06-09 04:12:52.624] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=50 (4 ms) 200
+[2026-06-09 04:12:54.641] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4 (10 ms) 200
+[2026-06-09 04:12:56.338] [32mhttp[39m: GET /api/cities?locale=tr&status=published&pagination%5BpageSize%5D=100&sort=ad%3Aasc (5 ms) 200
+[2026-06-09 04:12:56.695] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9 (8 ms) 200
+[2026-06-09 04:12:58.382] [32mhttp[39m: GET /api/places?locale=tr&status=published&pagination%5BpageSize%5D=200&fields%5B0%5D=documentId (5 ms) 200
+[2026-06-09 04:12:58.742] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd (10 ms) 200
+[2026-06-09 04:13:00.419] [32mhttp[39m: GET /api/places?filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=l6hbev586rkrpbtbeoswc3f4&locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&sort=puan%3Adesc (12 ms) 200
+[2026-06-09 04:13:00.793] [32mhttp[39m: GET /api/places?locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=wgw5zu0rt6ebusmm5yveoy55 (10 ms) 200
+[2026-06-09 04:13:25.247] [32mhttp[39m: GET /api/places?filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=sfuvo24o4od7yn38q23ya9b9&locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&sort=puan%3Adesc (12 ms) 200
+[2026-06-09 04:13:41.564] [32mhttp[39m: GET /api/places?filters%5Bcity%5D%5BdocumentId%5D%5B%24eq%5D=bukf6o29vskabhkbi2kiqcrd&locale=tr&status=published&populate=%2A&pagination%5BpageSize%5D=100&sort=puan%3Adesc (15 ms) 200
+[2026-06-09 04:13:44.137] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_100d93a893.jpg (1 ms) 200
+[2026-06-09 04:13:44.455] [32mhttp[39m: GET /uploads/ankara_antkabir_ataturk_ve_kurtulus_savas_muzesi_100d93a893.jpg (2 ms) 200

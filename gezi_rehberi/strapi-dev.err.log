@@ -1,0 +1,18 @@
+- Cleaning dist dir C:/Users/gurso/Desktop/gezi_rehberi/gezi_rehberi/gezi-rehberi-backend/dist
+√ Cleaning dist dir (14ms)
+- Loading Strapi
+- Building build context
+√ Building build context (238ms)
+- Creating admin
+√ Creating admin (812ms)
+√ Loading Strapi (4213ms)
+- Generating types
+√ Generating types (514ms)
+- Compiling TS
+- Cleaning dist dir C:/Users/gurso/Desktop/gezi_rehberi/gezi_rehberi/gezi-rehberi-backend/dist
+√ Cleaning dist dir (47ms)
+√ Compiling TS (3681ms)
+
+  Error: read ECONNRESET
+      at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+
